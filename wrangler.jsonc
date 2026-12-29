@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "queletricista-orcamentos",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-09-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": { "binding": "ASSETS", "not_found_handling": "single-page-application", "run_worker_first": true },
+  // Os zeros só interessam ao publicar no Cloudflare (ver LEIA-ME.md). No computador não é preciso mexer.
+  "d1_databases": [
+    { "binding": "DB", "database_name": "queletricista-orcamentos", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "migrations" }
+  ],
+  "kv_namespaces": [{ "binding": "FICHEIROS", "id": "00000000000000000000000000000000" }],
+  "vars": { "TEAM_DOMAIN": "", "POLICY_AUD": "" }
+}
