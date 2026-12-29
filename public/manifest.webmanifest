@@ -1,0 +1,1 @@
+{ "name": "QuEletricista Orçamentos", "short_name": "Orçamentos", "start_url": "/", "display": "standalone", "background_color": "#F5F4F0", "theme_color": "#0D0F14", "icons": [{ "src": "/icone.svg", "sizes": "any", "type": "image/svg+xml" }] }
